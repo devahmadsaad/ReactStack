@@ -1,3 +1,43 @@
+# 1.0.0 (2026-03-30)
+
+
+### Bug Fixes
+
+* add demo banner at the top of the landing page ([60de817](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/60de8170e9d0205141134bfcffa15bbab3b176e7))
+* chnage dashboard index message button in french translation ([0c3a60b](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/0c3a60b2266f84f0fa107b2b566d281b38b3ca33))
+* clerk integration ([c564210](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/c564210720618afd0cf213a4d1663eab26268823))
+* hide text in logo used in dashboard and add spacing for sign in button used in navbar ([de13987](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/de13987560dae19499e8a0286ff502111c2d9889))
+* in dashboard, make the logo smaller, display without text ([ea3ff27](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/ea3ff277f505157d640485d28c7ccacd1956b430))
+* issue to build Next.js with Node.js 22.7, use 22.6 instead ([860ca1c](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/860ca1cbd4d0d1cf7a3f583b5c8a2e116d4e312d))
+* redirect user to the landing page after signing out ([1f5136b](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/1f5136b57c58f1afa97a720b5fafa0ba595752e5))
+* remove custom framework configuration for i18n-ally vscode ([36c6b10](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/36c6b10deac202af787714f0cc676b223ad2a0dd))
+* remove hydration error and unify with pro version 1.6.1 ([176d985](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/176d9851c79cdcccf8ee665ccff4a6e1427dde2c))
+* remove update deps github workflow, add separator in dashboard header ([be539fc](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/be539fc1e0a64738602fdb611f9f6d1e509078ea))
+* update checkly.config.ts ([c76ce5e](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/c76ce5e7a58b174a297ba806b43377a2be920afb))
+* update clerk to the latest version and update middlware to use await with auth ([93c7984](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/93c7984e9e60b75e0189641ed1afecfb9b50321f))
+* update logicalId in checkly configuration ([34c5dd1](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/34c5dd13c2b1e8c657cba02f659eb3f8786fc1c8))
+* use new vitest vscode setting for preventing automatic opening of the test results ([3f4967e](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/3f4967ef023e711ebd7b8fe9ad440404de2e5e65))
+
+
+### Features
+
+* add custom framework for i18n-ally and replace deprecated Jest VSCode configuration ([51f0af8](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/51f0af84d38aeb4d0699a2a37245242fa3da211a))
+* add link to the GitHub repository ([79f048d](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/79f048d4de7128f764df0dee18c013720d28440c))
+* create dashboard header component ([f0c7ffd](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/f0c7ffdb784fc3a6156b195c2f2ec4b2077385ae))
+* don't redirect to organization-selection if the user is already on this page ([e89ab95](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/e89ab95e8ad94550c65986b6a9ed18a697a3acc2))
+* initial commit ([92b2c9c](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/92b2c9c0be2d97c7a8f4efe135ae923367846cee))
+* launching SaaS boilerplate for helping developers to build SaaS quickly ([750e580](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/750e58052448e72a9173fddca27692933130a298))
+* make the landing page responsive and works on mobile ([af9a396](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/af9a396a2d1ec87a417f475187f57f67964bd1b0))
+* make user dashboard responsive ([0674431](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/06744316b08368b7c28d2dc47ce01253b136733b))
+* migreate Env.mjs file to Env.ts ([ccdd0f8](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/ccdd0f89b635503e83997803551e5cc22ca5d8b9))
+* remove next-sitemap and use the native Next.js sitemap/robots.txt ([3303417](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/3303417fa9b6f5c38acba7e70ba0bb315588ea63))
+* update de Next.js Boilerplate v3.58.1 ([54d0790](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/54d0790fe5a7ec6f4def0937ed4512826d1cc5b5))
+* update to Drizzle Kit 0.22, Storybook 8, migrate to vitest ([3c44d9c](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/3c44d9c39552090f301f851ab3d634005e1e9ae7))
+* update to Next.js Boilerpalte v3.54 ([a0af399](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/a0af39927046fcfa4dde62066f5c677ec80c7143))
+* upgrade to Clerk v5 and use Clerk's Core 2 ([38487eb](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/38487eb345226de655e8d4fe517e58782b6d6d00))
+* use Node.js version 20 and 22 in GitHub Actions ([3a6de3e](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/3a6de3e45621dd66955020879884dd788ccc1a56))
+* vscode jest open test result view on test fails and add unauthenticatedUrl in clerk middleware ([a937125](https://github.com/Faiz-ahmd/ReactSaaSKit/commit/a9371257a18cc7fa272efb892125987de197a2ef))
+
 ## [1.7.7](https://github.com/ixartz/SaaS-Boilerplate/compare/v1.7.6...v1.7.7) (2025-12-12)
 
 
